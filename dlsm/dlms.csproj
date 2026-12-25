@@ -1,0 +1,2341 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{5455DEAD-CC57-47AE-8D6D-CE3CC319E478}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>dlsm</RootNamespace>
+    <AssemblyName>dlms</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <TargetFrameworkProfile>
+    </TargetFrameworkProfile>
+    <FileAlignment>512</FileAlignment>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x64\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <OutputPath>bin\x64\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="BouncyCastle.Crypto, Version=1.8.9.0, Culture=neutral, PublicKeyToken=0e99375e54769942">
+      <HintPath>..\packages\BouncyCastle.1.8.9\lib\BouncyCastle.Crypto.dll</HintPath>
+    </Reference>
+    <Reference Include="ChilkatDotNet48, Version=11.5.0.0, Culture=neutral, PublicKeyToken=eb5fc1fc52ef09bd, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Users\saras\Downloads\Compressed\chilkatdotnet48-win32\chilkatdotnet48-win32\ChilkatDotNet48.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.CrystalReports.TemplateEngine, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="CrystalDecisions.Data.AdoDotNetInterop, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Web, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="FlashControlV71, Version=1.0.3187.32366, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="Microsoft.Bcl.AsyncInterfaces, Version=10.0.0.11, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Bcl.AsyncInterfaces.10.0.11\lib\net462\Microsoft.Bcl.AsyncInterfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Configuration, Version=10.0.0.11, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.Configuration.10.0.11\lib\net462\Microsoft.Extensions.Configuration.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Configuration.Abstractions, Version=10.0.0.11, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.Configuration.Abstractions.10.0.11\lib\net462\Microsoft.Extensions.Configuration.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Configuration.Binder, Version=10.0.0.11, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.Configuration.Binder.10.0.11\lib\net462\Microsoft.Extensions.Configuration.Binder.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Configuration.FileExtensions, Version=10.0.0.11, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.Configuration.FileExtensions.10.0.11\lib\net462\Microsoft.Extensions.Configuration.FileExtensions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Configuration.Json, Version=10.0.0.11, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.Configuration.Json.10.0.11\lib\net462\Microsoft.Extensions.Configuration.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.FileProviders.Abstractions, Version=10.0.0.11, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.FileProviders.Abstractions.10.0.11\lib\net462\Microsoft.Extensions.FileProviders.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.FileProviders.Physical, Version=10.0.0.11, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.FileProviders.Physical.10.0.11\lib\net462\Microsoft.Extensions.FileProviders.Physical.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.FileSystemGlobbing, Version=10.0.0.11, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.FileSystemGlobbing.10.0.11\lib\net462\Microsoft.Extensions.FileSystemGlobbing.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Primitives, Version=10.0.0.11, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.Primitives.10.0.11\lib\net462\Microsoft.Extensions.Primitives.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.TeamFoundation.WorkItemTracking.Proxy, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.Windows.Design.Interaction, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.5.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Buffers.4.6.1\lib\net462\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.IO.Pipelines, Version=10.0.0.11, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.IO.Pipelines.10.0.11\lib\net462\System.IO.Pipelines.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Management" />
+    <Reference Include="System.Memory, Version=4.0.5.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Memory.4.6.3\lib\net462\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Messaging" />
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.6.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Numerics.Vectors.4.6.1\lib\net462\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=6.0.3.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.6.1.2\lib\net462\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Encodings.Web, Version=10.0.0.11, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Text.Encodings.Web.10.0.11\lib\net462\System.Text.Encodings.Web.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Json, Version=10.0.0.11, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Text.Json.10.0.11\lib\net462\System.Text.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.4.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Threading.Tasks.Extensions.4.6.3\lib\net462\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ValueTuple" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ActiveTODSeason1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ActiveTODSeason.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ActiveTODWeek1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ActiveTODWeek.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="AscLoadSurvey.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>AscLoadSurvey.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Billing.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BillingforTamilNadu.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BillingforTamilNadu.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BillingNewforTN.cs">
+      <DependentUpon>BillingNewforTN.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="BiMode11.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BiMode1.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BiMode21.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BiMode2.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Board.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Board.designer.cs">
+      <DependentUpon>Board.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BootLoader.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BootLoader.Designer.cs">
+      <DependentUpon>BootLoader.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BSES_LoadSurvey1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BSES_LoadSurvey.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BSES_Status.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BSES_Status.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="chartreport1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>chartreport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CMRI_Setting.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CMRI_Setting.designer.cs">
+      <DependentUpon>CMRI_Setting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Compare.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Compare.designer.cs">
+      <DependentUpon>Compare.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BiMode3.cs">
+      <DependentUpon>BiMode3.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Billing_Export.cs">
+      <DependentUpon>Billing_Export.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="AEWCMRI_Setting.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AEWCMRI_Setting.designer.cs">
+      <DependentUpon>AEWCMRI_Setting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Configuration.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Configuration.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Copy of AscLoadSurvey.cs">
+      <DependentUpon>Copy of AscLoadSurvey.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Credential.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Credential.Designer.cs">
+      <DependentUpon>Credential.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DescsinglephaseCopy of Dayload.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DescsinglephaseCopy of Dayload.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="DescSingle_Phase_NONROLLOVER TAMPER Profile.cs">
+      <DependentUpon>DescSingle_Phase_NONROLLOVER TAMPER Profile.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="BSESnameplateNew.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BSESnameplateNew.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="DirectnameplateNew1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DirectnameplateNew.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="DLSM_GUI.Activity.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DLSM_GUI.ActivityFlow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DLSM_GUI.Progress.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DLSM_GUI.Status.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Exit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Exit.designer.cs">
+      <DependentUpon>Exit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HES CONFIGURATION.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HES CONFIGURATION.Designer.cs">
+      <DependentUpon>HES CONFIGURATION.cs</DependentUpon>
+    </Compile>
+    <Compile Include="JetAccess.cs" />
+    <Compile Include="LoadSurvey1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>LoadSurvey.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Power_Failwithoutduration.cs">
+      <DependentUpon>Power_Failwithoutduration.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="IntellismartLoadSurvey.cs">
+      <DependentUpon>IntellismartLoadSurvey.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="PassiveTODSeason1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>PassiveTODSeason.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PassiveTODWeek1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>PassiveTODWeek.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="progessbar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="progessbar.Designer.cs">
+      <DependentUpon>progessbar.cs</DependentUpon>
+    </Compile>
+    <Compile Include="singlephaseCurrent_Phase_Tamp1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>singlephaseCurrent_Phase_Tamp.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="singlephaseCurrent_Phase_TampVizac.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>singlephaseCurrent_Phase_TampVizac.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="singlephaseCurrent_Phase_Tampwithduration1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>singlephaseCurrent_Phase_Tampwithduration.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="singlephaseCurrent_Phase_TampwithdurationVizac1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>singlephaseCurrent_Phase_TampwithdurationVizac.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Single_Voltage_Phase_Tamp1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Single_Voltage_Phase_Tamp.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Single_Voltage_Phase_TampVizac1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Single_Voltage_Phase_TampVizac.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BSES_Voltage_Tampwithduration.cs">
+      <DependentUpon>BSES_Voltage_Tampwithduration.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Single_Voltage_Phase_Tampwithduration.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Single_Voltage_Phase_Tampwithduration.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Single_Voltage_Phase_TampwithdurationVizac1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Single_Voltage_Phase_TampwithdurationVizac.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BSES_OtherTampduration.cs">
+      <DependentUpon>BSES_OtherTampduration.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="BSES_Current_Tampwithduration.cs">
+      <DependentUpon>BSES_Current_Tampwithduration.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Copy of Eventtamp.cs">
+      <DependentUpon>Copy of Eventtamp.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="DayloadwithoutMD.cs">
+      <DependentUpon>DayloadwithoutMD.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Copy of TOD_timming1.cs">
+      <DependentUpon>Copy of TOD_timming.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Eventtamp.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Eventtamp.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="event_tamper.cs">
+      <DependentUpon>event_tamper.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="CrystalReport3.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CrystalReport3.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="HHU-FILE.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HHU-FILE.designer.cs">
+      <DependentUpon>HHU-FILE.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Password Details.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Password Details.Designer.cs">
+      <DependentUpon>Password Details.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Port Setting.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Port Setting.Designer.cs">
+      <DependentUpon>Port Setting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="scheduling Form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="scheduling Form.Designer.cs">
+      <DependentUpon>scheduling Form.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Selective.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Selective.Designer.cs">
+      <DependentUpon>Selective.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Smart_dayload.cs">
+      <DependentUpon>Smart_dayload.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Copy of VI_phaseLoadSurvey1.cs">
+      <DependentUpon>Copy of VI_phaseLoadSurvey.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="singlekwhphaseLoadSurvey.cs">
+      <DependentUpon>singlekwhphaseLoadSurvey.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="SinglephaseDayload.cs">
+      <DependentUpon>SinglephaseDayload.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="singlephaseCopy of Dayload.cs">
+      <DependentUpon>singlephaseCopy of Dayload.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Copy of maxldreport1.cs">
+      <DependentUpon>Copy of maxldreport.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="DataTs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DataTs.Designer.cs">
+      <DependentUpon>DataTs.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HES.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HES.designer.cs">
+      <DependentUpon>HES.cs</DependentUpon>
+    </Compile>
+    <Compile Include="mdbillrpt3.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>mdbillrpt3.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="mdbillTamilNaduDayload.cs">
+      <DependentUpon>mdbillTamilNaduDayload.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="PUSH_EVENT.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PUSH_EVENT.Designer.cs">
+      <DependentUpon>PUSH_EVENT.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Smart_Setting.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Smart_Setting.Designer.cs">
+      <DependentUpon>Smart_Setting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Status1.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Status11.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Status1.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Tamp1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Tamp.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Tampduration1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Tampduration.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="TampdurationVizac1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>TampdurationVizac.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Tampers.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Tampers.designer.cs">
+      <DependentUpon>Tampers.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TampVizac1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>TampVizac.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="todt.cs">
+      <DependentUpon>todt.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="CrystalReport2.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CrystalReport2.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="nameplateNew.cs">
+      <DependentUpon>nameplateNew.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="UiKit.cs" />
+    <Compile Include="UiMode3.cs">
+      <DependentUpon>UiMode3.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="MDbillingprofile.cs">
+      <DependentUpon>MDbillingprofile.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="DirectNamePlatedetails.cs">
+      <DependentUpon>DirectNamePlatedetails.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Copy of Dayload.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Copy of Dayload.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Copy of NamePlatedetails.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Copy of NamePlatedetails.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Copy of phaseLoadSurvey1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Copy of phaseLoadSurvey.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="DailyGraph.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DailyGraph.designer.cs">
+      <DependentUpon>DailyGraph.cs</DependentUpon>
+    </Compile>
+    <Compile Include="dayloadgraphreport1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dayloadgraphreport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="DLSM GUI.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DLSM GUI.Designer.cs">
+      <DependentUpon>DLSM GUI.cs</DependentUpon>
+    </Compile>
+    <Compile Include="drivedphaseLoadSurvey1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>drivedphaseLoadSurvey.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Gridview.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Gridview.designer.cs">
+      <DependentUpon>Gridview.cs</DependentUpon>
+    </Compile>
+    <Compile Include="kwhphaseLoadSurvey1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>kwhphaseLoadSurvey.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="LoadSurveyGraph.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LoadSurveyGraph.designer.cs">
+      <DependentUpon>LoadSurveyGraph.cs</DependentUpon>
+    </Compile>
+    <Compile Include="maxldreport1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>maxldreport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="MaxMinLoadSurvey1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>MaxMinLoadSurvey.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="mdbillINST_For_All.cs">
+      <DependentUpon>mdbillINST_For_All.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Copy of INST_For_All.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Copy of INST_For_All.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="display.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="display.designer.cs">
+      <DependentUpon>display.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form12.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form12.designer.cs">
+      <DependentUpon>Form12.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LoadSurveyVIReport.cs">
+      <DependentUpon>LoadSurveyVIReport.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="LoadSurveyEnergy.cs">
+      <DependentUpon>LoadSurveyEnergy.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="DerivedDayload_Ukpcl.cs">
+      <DependentUpon>DerivedDayload_Ukpcl.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="CrystalReport1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CrystalReport1.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Instdata_for_all.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Instdata_for_all.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="LoadSurveyNormal.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>LoadSurveyNormal.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="MDIParent1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MDIParent1.designer.cs">
+      <DependentUpon>MDIParent1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Meter Analyser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Meter Analyser.designer.cs">
+      <DependentUpon>Meter Analyser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="phaseDayload1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>phaseDayload.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="phaseDayloadDrived1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>phaseDayloadDrived.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="REPORT_VIEW.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="REPORT_VIEW.designer.cs">
+      <DependentUpon>REPORT_VIEW.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TamilNaduDayload.cs">
+      <DependentUpon>TamilNaduDayload.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Dayload1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Dayload.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ExportBilling.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ExportBilling.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ImportBilling.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ImportBilling.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Billing1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Billing.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Billingwithtampercnt_SM.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Billingwithtampercnt_SM.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Billing_SM1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Billing_SM.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Changepassword.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Changepassword.Designer.cs">
+      <DependentUpon>Changepassword.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CMRI_DUMP.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CMRI_DUMP.Designer.cs">
+      <DependentUpon>CMRI_DUMP.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Com.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Com.Designer.cs">
+      <DependentUpon>Com.cs</DependentUpon>
+    </Compile>
+    <Compile Include="comm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="comm.Designer.cs">
+      <DependentUpon>comm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="bill.cs">
+      <DependentUpon>bill.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Consumer_Details.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Consumer_Details.Designer.cs">
+      <DependentUpon>Consumer_Details.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CONVERSION_PAGE.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CONVERSION_PAGE.Designer.cs">
+      <DependentUpon>CONVERSION_PAGE.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Activeseaon.cs">
+      <DependentUpon>Activeseaon.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Active_TOD.cs">
+      <DependentUpon>Active_TOD.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Billingwithtampercnt.cs">
+      <DependentUpon>Billingwithtampercnt.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="AvonTransaction1.cs">
+      <DependentUpon>AvonTransaction1.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Avg_Curr_LoadSurvey.cs">
+      <DependentUpon>Avg_Curr_LoadSurvey.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Billing_Avgload.cs">
+      <DependentUpon>Billing_Avgload.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Copy of singlephaseCurrent_Phase_Tamp.cs">
+      <DependentUpon>Copy of singlephaseCurrent_Phase_Tamp.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="CreateTables.cs" />
+    <Compile Include="Power_Fail.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Power_Fail.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BSES_Current_Tamp.cs">
+      <DependentUpon>BSES_Current_Tamp.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Copy of INST1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Copy of INST.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="INST_For_All.cs">
+      <DependentUpon>INST_For_All.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="LoadSurvey_ip.cs">
+      <DependentUpon>LoadSurvey_ip.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="New_CMRI_Setting.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="New_CMRI_Setting.Designer.cs">
+      <DependentUpon>New_CMRI_Setting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="REPORT_VIEW1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="REPORT_VIEW1.designer.cs">
+      <DependentUpon>REPORT_VIEW1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Single_Phase_NONROLLOVER TAMPER Profile.cs">
+      <DependentUpon>Single_Phase_NONROLLOVER TAMPER Profile.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="BSES_Voltage_Tamp.cs">
+      <DependentUpon>BSES_Voltage_Tamp.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="singlephaseTamper.cs">
+      <DependentUpon>singlephaseTamper.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Current_Phase_Tamp.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Current_Phase_Tamp.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="NONROLLOVER TAMPER Profile.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>NONROLLOVER TAMPER Profile.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Passive_TOD_timming.cs">
+      <DependentUpon>Passive_TOD_timming.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="TAMPER Summary1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>TAMPER Summary.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="TOD_timming_3p.cs">
+      <DependentUpon>TOD_timming_3p.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="newDayload.cs">
+      <DependentUpon>newDayload.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Dayload_Ukpcl.cs">
+      <DependentUpon>Dayload_Ukpcl.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="INST_Uttranchal .cs">
+      <DependentUpon>INST_Uttranchal .rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="DyLoad.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DyLoad.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="LNTTransaction1.cs">
+      <DependentUpon>LNTTransaction1.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="HPLTransaction1.cs">
+      <DependentUpon>HPLTransaction1.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="GenusTransaction1.cs">
+      <DependentUpon>GenusTransaction1.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="TOD_timming1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>TOD_timming.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Tranction_tamp.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Tranction_tamp.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Transaction1.cs">
+      <DependentUpon>Transaction1.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Tamp_du.cs">
+      <DependentUpon>Tamp_du.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Phase_Tamp_du.cs">
+      <DependentUpon>Phase_Tamp_du.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Data_View.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Data_View.Designer.cs">
+      <DependentUpon>Data_View.cs</DependentUpon>
+    </Compile>
+    <Compile Include="INST_SM1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>INST_SM.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PhaseInstant.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>PhaseInstant.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Phase_Tamp.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Phase_Tamp.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Power_Fail1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Power_Fail1.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Programable_Parameter_withoutPSeq.cs">
+      <DependentUpon>Programable_Parameter_withoutPSeq.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="BSES_OtherTamp.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BSES_OtherTamp.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="TOD8zonewithoutkvah.cs">
+      <DependentUpon>TOD8zonewithoutkvah.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="TOD8zonewithoutMD.cs">
+      <DependentUpon>TOD8zonewithoutMD.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="TOD8zone.cs">
+      <DependentUpon>TOD8zone.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="TOD6zonewithoutkvah.cs">
+      <DependentUpon>TOD6zonewithoutkvah.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="TOD6zonewithoutMD.cs">
+      <DependentUpon>TOD6zonewithoutMD.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="TOD6zone.cs">
+      <DependentUpon>TOD6zone.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="TOD4zonewithoutkvah.cs">
+      <DependentUpon>TOD4zonewithoutkvah.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="TOD4zonewithoutMD.cs">
+      <DependentUpon>TOD4zonewithoutMD.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="TOD4zone.cs">
+      <DependentUpon>TOD4zone.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="TOD2zonewithoutkvah.cs">
+      <DependentUpon>TOD2zonewithoutkvah.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="TOD2zonewithoutMD.cs">
+      <DependentUpon>TOD2zonewithoutMD.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="TOD2zone.cs">
+      <DependentUpon>TOD2zone.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="otherTransaction1.cs">
+      <DependentUpon>otherTransaction1.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Form2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form2.Designer.cs">
+      <DependentUpon>Form2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Graph.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Graph.Designer.cs">
+      <DependentUpon>Graph.cs</DependentUpon>
+    </Compile>
+    <Compile Include="phaseBilling.cs">
+      <DependentUpon>phaseBilling.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="INST1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>INST.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="License .cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="License .Designer.cs">
+      <DependentUpon>License .cs</DependentUpon>
+    </Compile>
+    <Compile Include="phaseINST.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>phaseINST.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="phaseLoadSurvey.cs">
+      <DependentUpon>phaseLoadSurvey.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="phaser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="phaser.designer.cs">
+      <DependentUpon>phaser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="phaseTamper.cs">
+      <DependentUpon>phaseTamper.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Passive_TOD.cs">
+      <DependentUpon>Passive_TOD.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="passiveseaon.cs">
+      <DependentUpon>passiveseaon.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="TODACTIVE.cs">
+      <DependentUpon>TODACTIVE.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Login_Page.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Login_Page.Designer.cs">
+      <DependentUpon>Login_Page.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TOD111.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>TOD11.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="transaction_event.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>transaction_event.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="transcationtamp.cs">
+      <DependentUpon>transcationtamp.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Programable_Parameter.cs">
+      <DependentUpon>Programable_Parameter.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="TOD.cs">
+      <DependentUpon>TOD.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Tamper.cs">
+      <DependentUpon>Tamper.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="oldLoadSurvey.cs">
+      <DependentUpon>oldLoadSurvey.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="DLSM GUI1PH.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DLSM GUI1PH.Designer.cs">
+      <DependentUpon>DLSM GUI1PH.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Main.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Main.Designer.cs">
+      <DependentUpon>Main.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MDIParent11.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MDIParent11.Designer.cs">
+      <DependentUpon>MDIParent11.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Nmplate.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Nmplate.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Power_off.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Power_off.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Report_Page.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report_Page.Designer.cs">
+      <DependentUpon>Report_Page.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NamePlatedetails.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>NamePlatedetails.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="tnDayload.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>tnDayload.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="todd.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>todd.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UniMode11.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>UniMode1.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UniMode21.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>UniMode2.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Viewer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Viewer.Designer.cs">
+      <DependentUpon>Viewer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="VI_phaseLoadSurvey1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>VI_phaseLoadSurvey.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Voltage_Phase_Tamp.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Voltage_Phase_Tamp.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="xml.cs" />
+    <Compile Include="XMLfile.cs" />
+    <Compile Include="XMlfileGen.cs" />
+    <EmbeddedResource Include="ActiveTODSeason.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>ActiveTODSeason1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ActiveTODWeek.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>ActiveTODWeek1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BillingforTamilNadu.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BillingforTamilNadu.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BillingNewforTN.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BillingNewforTN.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BiMode1.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BiMode11.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BiMode2.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BiMode21.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Board.resx">
+      <DependentUpon>Board.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BootLoader.resx">
+      <DependentUpon>BootLoader.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BSES_LoadSurvey.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BSES_LoadSurvey1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="chartreport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>chartreport1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CMRI_Setting.resx">
+      <DependentUpon>CMRI_Setting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Compare.resx">
+      <DependentUpon>Compare.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BiMode3.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BiMode3.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing_Export.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Billing_Export.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AEWCMRI_Setting.resx">
+      <DependentUpon>AEWCMRI_Setting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AscLoadSurvey.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>AscLoadSurvey.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Configuration.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Configuration.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Copy of AscLoadSurvey.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Copy of AscLoadSurvey.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Credential.resx">
+      <DependentUpon>Credential.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DescSingle_Phase_NONROLLOVER TAMPER Profile.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>DescSingle_Phase_NONROLLOVER TAMPER Profile.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DescsinglephaseCopy of Dayload.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>DescsinglephaseCopy of Dayload.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BSESnameplateNew.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BSESnameplateNew.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DirectnameplateNew.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>DirectnameplateNew1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Exit.resx">
+      <DependentUpon>Exit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HES CONFIGURATION.resx">
+      <DependentUpon>HES CONFIGURATION.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LoadSurvey.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>LoadSurvey1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Power_Failwithoutduration.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Power_Failwithoutduration.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IntellismartLoadSurvey.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>IntellismartLoadSurvey.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PassiveTODSeason.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>PassiveTODSeason1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PassiveTODWeek.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>PassiveTODWeek1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="singlephaseCurrent_Phase_Tamp.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>singlephaseCurrent_Phase_Tamp1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="singlephaseCurrent_Phase_TampVizac.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>singlephaseCurrent_Phase_TampVizac.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="singlephaseCurrent_Phase_Tampwithduration.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>singlephaseCurrent_Phase_Tampwithduration1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="singlephaseCurrent_Phase_TampwithdurationVizac.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>singlephaseCurrent_Phase_TampwithdurationVizac1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Single_Voltage_Phase_Tamp.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Single_Voltage_Phase_Tamp1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Single_Voltage_Phase_TampVizac.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Single_Voltage_Phase_TampVizac1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BSES_Voltage_Tampwithduration.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BSES_Voltage_Tampwithduration.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Single_Voltage_Phase_Tampwithduration.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Single_Voltage_Phase_Tampwithduration.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Single_Voltage_Phase_TampwithdurationVizac.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Single_Voltage_Phase_TampwithdurationVizac1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BSES_OtherTampduration.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BSES_OtherTampduration.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BSES_Current_Tampwithduration.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BSES_Current_Tampwithduration.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Copy of Eventtamp.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Copy of Eventtamp.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DayloadwithoutMD.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>DayloadwithoutMD.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Copy of TOD_timming.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Copy of TOD_timming1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Eventtamp.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Eventtamp.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="event_tamper.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>event_tamper.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CrystalReport3.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReport3.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HHU-FILE.resx">
+      <DependentUpon>HHU-FILE.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Password Details.resx">
+      <DependentUpon>Password Details.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Port Setting.resx">
+      <DependentUpon>Port Setting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="scheduling Form.resx">
+      <DependentUpon>scheduling Form.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Selective.resx">
+      <DependentUpon>Selective.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Smart_dayload.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Smart_dayload.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Copy of VI_phaseLoadSurvey.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Copy of VI_phaseLoadSurvey1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="singlekwhphaseLoadSurvey.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>singlekwhphaseLoadSurvey.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SinglephaseDayload.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>SinglephaseDayload.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="singlephaseCopy of Dayload.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>singlephaseCopy of Dayload.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Copy of maxldreport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Copy of maxldreport1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DataTs.resx">
+      <DependentUpon>DataTs.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HES.resx">
+      <DependentUpon>HES.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="mdbillrpt3.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>mdbillrpt3.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="mdbillTamilNaduDayload.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>mdbillTamilNaduDayload.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PUSH_EVENT.resx">
+      <DependentUpon>PUSH_EVENT.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Smart_Setting.resx">
+      <DependentUpon>Smart_Setting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Status1.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Status11.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Tamp.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Tamp1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Tampduration.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Tampduration1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TampdurationVizac.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>TampdurationVizac1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Tampers.resx">
+      <DependentUpon>Tampers.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TampVizac.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>TampVizac1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="todt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>todt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CrystalReport2.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReport2.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="nameplateNew.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>nameplateNew.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UiMode3.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>UiMode3.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MDbillingprofile.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>MDbillingprofile.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DirectNamePlatedetails.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>DirectNamePlatedetails.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Copy of Dayload.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Copy of Dayload.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Copy of NamePlatedetails.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Copy of NamePlatedetails.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Copy of phaseLoadSurvey.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Copy of phaseLoadSurvey1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DailyGraph.resx">
+      <DependentUpon>DailyGraph.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="dayloadgraphreport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>dayloadgraphreport1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DLSM GUI.resx">
+      <DependentUpon>DLSM GUI.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="drivedphaseLoadSurvey.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>drivedphaseLoadSurvey1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Gridview.resx">
+      <DependentUpon>Gridview.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="kwhphaseLoadSurvey.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>kwhphaseLoadSurvey1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LoadSurveyGraph.resx">
+      <DependentUpon>LoadSurveyGraph.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="maxldreport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>maxldreport1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MaxMinLoadSurvey.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>MaxMinLoadSurvey1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="mdbillINST_For_All.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>mdbillINST_For_All.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Copy of INST_For_All.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Copy of INST_For_All.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="display.resx">
+      <DependentUpon>display.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form12.resx">
+      <DependentUpon>Form12.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LoadSurveyVIReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>LoadSurveyVIReport.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LoadSurveyEnergy.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>LoadSurveyEnergy.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DerivedDayload_Ukpcl.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>DerivedDayload_Ukpcl.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CrystalReport1.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReport1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Instdata_for_all.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Instdata_for_all.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LoadSurveyNormal.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>LoadSurveyNormal.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MDIParent1.resx">
+      <DependentUpon>MDIParent1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Meter Analyser.resx">
+      <DependentUpon>Meter Analyser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="phaseDayload.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>phaseDayload1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="phaseDayloadDrived.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>phaseDayloadDrived1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="REPORT_VIEW.resx">
+      <DependentUpon>REPORT_VIEW.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TamilNaduDayload.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>TamilNaduDayload.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dayload.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Dayload1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ExportBilling.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>ExportBilling.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ImportBilling.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>ImportBilling.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Billing1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billingwithtampercnt_SM.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Billingwithtampercnt_SM.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing_SM.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Billing_SM1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Changepassword.resx">
+      <DependentUpon>Changepassword.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CMRI_DUMP.resx">
+      <DependentUpon>CMRI_DUMP.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Com.resx">
+      <DependentUpon>Com.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="comm.resx">
+      <DependentUpon>comm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="bill.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>bill.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Consumer_Details.resx">
+      <DependentUpon>Consumer_Details.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CONVERSION_PAGE.resx">
+      <DependentUpon>CONVERSION_PAGE.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Activeseaon.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Activeseaon.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Active_TOD.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Active_TOD.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billingwithtampercnt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Billingwithtampercnt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AvonTransaction1.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>AvonTransaction1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Avg_Curr_LoadSurvey.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Avg_Curr_LoadSurvey.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing_Avgload.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Billing_Avgload.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Copy of singlephaseCurrent_Phase_Tamp.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Copy of singlephaseCurrent_Phase_Tamp.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Power_Fail.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Power_Fail.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BSES_Current_Tamp.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BSES_Current_Tamp.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Copy of INST.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Copy of INST1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="INST_For_All.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>INST_For_All.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LoadSurvey_ip.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>LoadSurvey_ip.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="New_CMRI_Setting.resx">
+      <DependentUpon>New_CMRI_Setting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="REPORT_VIEW1.resx">
+      <DependentUpon>REPORT_VIEW1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Single_Phase_NONROLLOVER TAMPER Profile.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Single_Phase_NONROLLOVER TAMPER Profile.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BSES_Voltage_Tamp.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BSES_Voltage_Tamp.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="singlephaseTamper.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>singlephaseTamper.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Current_Phase_Tamp.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Current_Phase_Tamp.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NONROLLOVER TAMPER Profile.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>NONROLLOVER TAMPER Profile.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Passive_TOD_timming.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Passive_TOD_timming.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TAMPER Summary.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>TAMPER Summary1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TOD_timming_3p.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>TOD_timming_3p.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="newDayload.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>newDayload.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dayload_Ukpcl.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Dayload_Ukpcl.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="INST_Uttranchal .rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>INST_Uttranchal .cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DyLoad.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>DyLoad.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LNTTransaction1.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>LNTTransaction1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HPLTransaction1.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>HPLTransaction1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GenusTransaction1.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>GenusTransaction1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TOD_timming.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>TOD_timming1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transaction1.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Transaction1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Tamp_du.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Tamp_du.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Phase_Tamp_du.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Phase_Tamp_du.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Data_View.resx">
+      <DependentUpon>Data_View.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="INST_SM.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>INST_SM1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PhaseInstant.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>PhaseInstant.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Phase_Tamp.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Phase_Tamp.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Power_Fail1.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Power_Fail1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Programable_Parameter_withoutPSeq.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Programable_Parameter_withoutPSeq.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BSES_OtherTamp.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BSES_OtherTamp.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TOD8zonewithoutkvah.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>TOD8zonewithoutkvah.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TOD8zonewithoutMD.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>TOD8zonewithoutMD.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TOD8zone.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>TOD8zone.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TOD6zonewithoutkvah.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>TOD6zonewithoutkvah.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TOD6zonewithoutMD.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>TOD6zonewithoutMD.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TOD6zone.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>TOD6zone.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TOD4zonewithoutkvah.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>TOD4zonewithoutkvah.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TOD4zonewithoutMD.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>TOD4zonewithoutMD.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TOD4zone.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>TOD4zone.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TOD2zonewithoutkvah.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>TOD2zonewithoutkvah.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TOD2zonewithoutMD.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>TOD2zonewithoutMD.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TOD2zone.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>TOD2zone.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="otherTransaction1.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>otherTransaction1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form2.resx">
+      <DependentUpon>Form2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Graph.resx">
+      <DependentUpon>Graph.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="phaseBilling.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>phaseBilling.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="INST.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>INST1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="License .resx">
+      <DependentUpon>License .cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="phaseINST.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>phaseINST.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="phaseLoadSurvey.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>phaseLoadSurvey.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="phaser.resx">
+      <DependentUpon>phaser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="phaseTamper.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>phaseTamper.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Passive_TOD.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Passive_TOD.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="passiveseaon.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>passiveseaon.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TODACTIVE.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>TODACTIVE.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Login_Page.resx">
+      <DependentUpon>Login_Page.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TOD11.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>TOD111.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Tranction_tamp.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Tranction_tamp.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="transaction_event.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>transaction_event.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="transcationtamp.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>transcationtamp.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Programable_Parameter.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Programable_Parameter.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TOD.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>TOD.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Tamper.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Tamper.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="oldLoadSurvey.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>oldLoadSurvey.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DLSM GUI1PH.resx">
+      <DependentUpon>DLSM GUI1PH.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Main.resx">
+      <DependentUpon>Main.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MDIParent11.resx">
+      <DependentUpon>MDIParent11.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nmplate.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Nmplate.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Power_off.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Power_off.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Report_Page.resx">
+      <DependentUpon>Report_Page.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NamePlatedetails.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>NamePlatedetails.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tnDayload.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>tnDayload.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BSES_Status.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BSES_Status.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="todd.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>todd.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UniMode1.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>UniMode11.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UniMode2.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>UniMode21.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Viewer.resx">
+      <DependentUpon>Viewer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="VI_phaseLoadSurvey.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>VI_phaseLoadSurvey1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Voltage_Phase_Tamp.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Voltage_Phase_Tamp.cs</LastGenOutput>
+    </EmbeddedResource>
+    <None Include="App.config">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="app.manifest" />
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <None Include="TOD2zone.mht" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="AccessibilityCplAdminLib">
+      <Guid>{714DD4F6-7676-4BDE-925A-C2FEC2073F36}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="CrystalReportsCommonObjectModelLib">
+      <Guid>{FDB9B69E-BA79-4B13-9E96-8373AF162AEA}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="CrystalReportsCubeDefModelLib">
+      <Guid>{44AD71D4-4905-491D-B179-B5D91EB57374}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="CrystalReportsDataDefModelLib">
+      <Guid>{9B2F3E7B-8D45-47E8-95D3-3A9C1B22437F}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="CrystalReportsReportDefModelLib">
+      <Guid>{BF40B97D-06EA-4AB1-91DE-18CB29A2B25A}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="Microsoft.Office.Core">
+      <Guid>{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>8</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="Microsoft.Office.Interop.Excel">
+      <Guid>{00020813-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>9</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="stdole">
+      <Guid>{00020430-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="VBIDE">
+      <Guid>{0002E157-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>5</VersionMajor>
+      <VersionMinor>3</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Bitmap1.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Import Project="..\packages\System.ValueTuple.4.6.2\build\net471\System.ValueTuple.targets" Condition="Exists('..\packages\System.ValueTuple.4.6.2\build\net471\System.ValueTuple.targets')" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\System.ValueTuple.4.6.2\build\net471\System.ValueTuple.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\System.ValueTuple.4.6.2\build\net471\System.ValueTuple.targets'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

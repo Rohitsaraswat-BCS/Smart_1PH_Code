@@ -1,0 +1,67 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37411.7
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "dlms", "dlsm\dlms.csproj", "{5455DEAD-CC57-47AE-8D6D-CE3CC319E478}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "TERRA V1.0.55", "TERRA V1.0.55\TERRA V1.0.55.vdproj", "{CCEEA50B-9CF8-4A6F-9C55-97E6188AAEA2}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "TERRA V1.0.57", "TERRA V1.0.57\TERRA V1.0.57.vdproj", "{A5899BCF-4645-2211-9767-31D50645675C}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "TERRA V1.0.58", "TERRA V1.0.58\TERRA V1.0.58.vdproj", "{0B5F716F-CD6A-8241-370F-327B62CD897E}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "TERRA V1.0.59", "TERRA V1.0.59\TERRA V1.0.59.vdproj", "{EB8ED177-5D55-0F87-FCE5-21B119F1DB7F}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "TERRA V1.0.60", "TERRA V1.0.60\TERRA V1.0.60.vdproj", "{C5F372E2-DAF8-8952-FE12-13F07BBD86DD}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "TERRA V1.0.61", "TERRA V1.0.61\TERRA V1.0.61.vdproj", "{27D6E23B-4222-2A41-62A0-1D021F894526}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5455DEAD-CC57-47AE-8D6D-CE3CC319E478}.Debug|Any CPU.ActiveCfg = Debug|x64
+		{5455DEAD-CC57-47AE-8D6D-CE3CC319E478}.Debug|x86.ActiveCfg = Debug|x86
+		{5455DEAD-CC57-47AE-8D6D-CE3CC319E478}.Debug|x86.Build.0 = Debug|x86
+		{5455DEAD-CC57-47AE-8D6D-CE3CC319E478}.Release|Any CPU.ActiveCfg = Release|x64
+		{5455DEAD-CC57-47AE-8D6D-CE3CC319E478}.Release|x86.ActiveCfg = Release|x86
+		{5455DEAD-CC57-47AE-8D6D-CE3CC319E478}.Release|x86.Build.0 = Release|x86
+		{CCEEA50B-9CF8-4A6F-9C55-97E6188AAEA2}.Debug|Any CPU.ActiveCfg = Debug
+		{CCEEA50B-9CF8-4A6F-9C55-97E6188AAEA2}.Debug|x86.ActiveCfg = Debug
+		{CCEEA50B-9CF8-4A6F-9C55-97E6188AAEA2}.Release|Any CPU.ActiveCfg = Release
+		{CCEEA50B-9CF8-4A6F-9C55-97E6188AAEA2}.Release|Any CPU.Build.0 = Release
+		{CCEEA50B-9CF8-4A6F-9C55-97E6188AAEA2}.Release|x86.ActiveCfg = Release
+		{A5899BCF-4645-2211-9767-31D50645675C}.Debug|Any CPU.ActiveCfg = Debug
+		{A5899BCF-4645-2211-9767-31D50645675C}.Debug|x86.ActiveCfg = Debug
+		{A5899BCF-4645-2211-9767-31D50645675C}.Release|Any CPU.ActiveCfg = Release
+		{A5899BCF-4645-2211-9767-31D50645675C}.Release|Any CPU.Build.0 = Release
+		{A5899BCF-4645-2211-9767-31D50645675C}.Release|x86.ActiveCfg = Release
+		{0B5F716F-CD6A-8241-370F-327B62CD897E}.Debug|Any CPU.ActiveCfg = Debug
+		{0B5F716F-CD6A-8241-370F-327B62CD897E}.Debug|x86.ActiveCfg = Debug
+		{0B5F716F-CD6A-8241-370F-327B62CD897E}.Release|Any CPU.ActiveCfg = Release
+		{0B5F716F-CD6A-8241-370F-327B62CD897E}.Release|x86.ActiveCfg = Release
+		{EB8ED177-5D55-0F87-FCE5-21B119F1DB7F}.Debug|Any CPU.ActiveCfg = Debug
+		{EB8ED177-5D55-0F87-FCE5-21B119F1DB7F}.Debug|x86.ActiveCfg = Debug
+		{EB8ED177-5D55-0F87-FCE5-21B119F1DB7F}.Release|Any CPU.ActiveCfg = Release
+		{EB8ED177-5D55-0F87-FCE5-21B119F1DB7F}.Release|x86.ActiveCfg = Release
+		{C5F372E2-DAF8-8952-FE12-13F07BBD86DD}.Debug|Any CPU.ActiveCfg = Debug
+		{C5F372E2-DAF8-8952-FE12-13F07BBD86DD}.Debug|x86.ActiveCfg = Debug
+		{C5F372E2-DAF8-8952-FE12-13F07BBD86DD}.Release|Any CPU.ActiveCfg = Release
+		{C5F372E2-DAF8-8952-FE12-13F07BBD86DD}.Release|x86.ActiveCfg = Release
+		{27D6E23B-4222-2A41-62A0-1D021F894526}.Debug|Any CPU.ActiveCfg = Debug
+		{27D6E23B-4222-2A41-62A0-1D021F894526}.Debug|x86.ActiveCfg = Debug
+		{27D6E23B-4222-2A41-62A0-1D021F894526}.Release|Any CPU.ActiveCfg = Release
+		{27D6E23B-4222-2A41-62A0-1D021F894526}.Release|x86.ActiveCfg = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {43E79C6F-6781-4ECE-9D8A-33A1E14E0841}
+	EndGlobalSection
+EndGlobal
